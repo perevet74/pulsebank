@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard — Pulse Bank</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script>(function(){if(localStorage.getItem('theme')==='dark'){document.documentElement.classList.add('dark-mode');document.body?.classList.add('dark-mode')}})()</script>
+    <style>
+        .action-buttons{display:flex;gap:8px;flex-wrap:wrap}
+        .balance-controls{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin:15px 0}
+        .balance-control{padding:15px;background:var(--bg-subtle);border-radius:var(--radius);border:1px solid var(--border)}
+        .balance-control h4{margin:0 0 10px 0;color:var(--text)}
+        .balance-display{font-size:24px;font-weight:700;color:var(--primary);margin:10px 0}
+    </style>
+</head>
+<body>
+<div class="preloader"><div class="preloader-inner"><div class="preloader-logo"></div><div class="preloader-text">PULSE BANK</div></div></div>
+
+<!-- Demo Notice -->
+<div class="demo-bar">This is a sample website for demonstration &amp; advertising purposes only &#8212; not an official banking institution.</div>
+
+    <nav class="navbar scrolled">
+        <div class="container"><div class="nav-wrapper">
+            <div class="logo"><a href="index.html"><div class="logo-mark">P</div><span class="logo-text">Pulse Bank</span></a></div>
+            <ul class="nav-menu"><li><a href="index.html">Home</a></li></ul>
+            <div class="nav-actions">
+                <button class="dark-toggle" aria-label="Toggle dark mode"><i class="fas fa-sun"></i><i class="fas fa-moon"></i></button>
+                <a href="#" onclick="logout();return false;" class="nav-login">Logout</a>
+                <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+            </div>
+        </div></div>
+    </nav>
+
+    <!-- Dashboard -->
+    <section class="dashboard-container">
+        <div class="container">
+            <div class="dashboard-header">
+                <h1><i class="fas fa-shield-alt"></i> Admin Dashboard</h1>
+                <p>Welcome, <span id="adminName"></span></p>
+            </div>
+
+            <div class="dashboard-stats">
+                <div class="dashboard-card fade-in">
+                    <h3>Total Users</h3>
+                    <div class="amount"><span id="totalUsers">0</span></div>
+                </div>
+                <div class="dashboard-card fade-in">
+                    <h3>Total Checking</h3>
+                    <div class="amount">$<span id="totalCheckingBalance">0.00</span></div>
+                </div>
+                <div class="dashboard-card fade-in">
+                    <h3>Total Savings</h3>
+                    <div class="amount">$<span id="totalSavingsBalance">0.00</span></div>
+                </div>
+                <div class="dashboard-card fade-in">
+                    <h3>Total Assets</h3>
+                    <div class="amount">$<span id="totalAssets">0.00</span></div>
+                </div>
+            </div>
+
+            <!-- Admin Tabs -->
+            <div class="admin-tabs">
+                <button class="admin-tab active" onclick="switchTab('users')">
+                    <i class="fas fa-users"></i> All Users
+                </button>
+                <button class="admin-tab" onclick="switchTab('pending')">
+                    <i class="fas fa-clock"></i> Pending Deposits <span id="pendingCount" class="badge">0</span>
+                </button>
+                <button class="admin-tab" onclick="switchTab('activities')">
+                    <i class="fas fa-chart-line"></i> All Activities
+                </button>
+            </div>
+
+            <!-- Users Tab -->
+            <div id="usersTab" class="tab-content active">
+                <div class="transactions-table fade-in">
+                    <h2 style="padding: 1.5rem; margin: 0; border-bottom: 1px solid var(--border);">
+                        <i class="fas fa-users"></i> User Management
+                    </h2>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Account Number</th>
+                                <th>Checking</th>
+                                <th>Savings</th>
+                                <th>Account Type</th>
+                                <th>Joined</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="usersBody">
+                            <tr>
+                                <td colspan="8" style="text-align: center; padding: 2rem;">Loading users...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Pending Deposits Tab -->
+            <div id="pendingTab" class="tab-content">
+                <div class="transactions-table fade-in">
+                    <h2 style="padding: 1.5rem; margin: 0; border-bottom: 1px solid var(--border);">
+                        <i class="fas fa-clock"></i> Pending Deposit Approvals
+                    </h2>
+                    <div id="pendingDepositsBody" style="padding: 1.5rem;">
+                        <p style="text-align: center; padding: 2rem;">Loading pending deposits...</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Activities Tab -->
+            <div id="activitiesTab" class="tab-content">
+                <div class="transactions-table fade-in">
+                    <h2 style="padding: 1.5rem; margin: 0; border-bottom: 1px solid var(--border);">
+                        <i class="fas fa-chart-line"></i> All Transactions & Activities
+                    </h2>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>User</th>
+                                <th>Account</th>
+                                <th>Type</th>
+                                <th>Description</th>
+                                <th>Amount</th>
+                                <th>Balance</th>
+                            </tr>
+                        </thead>
+                        <tbody id="activitiesBody">
+                            <tr>
+                                <td colspan="7" style="text-align: center; padding: 2rem;">Loading activities...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- User Management Modal -->
+    <div id="userManageModal" class="modal">
+        <div class="modal-content" style="max-width: 700px;">
+            <div class="modal-header">
+                <h2><i class="fas fa-user-cog"></i> Manage User</h2>
+                <button class="close-modal" onclick="closeModal('userManageModal')">&times;</button>
+            </div>
+            <div id="userManageContent">
+                <!-- Content loaded dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/admin-dashboard.js"></script>
+</body>
+</html>

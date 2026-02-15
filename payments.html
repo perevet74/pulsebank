@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payments — Auto Loan Center, Bill Pay, Alerts | Pulse Bank</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script>(function(){if(localStorage.getItem('theme')==='dark'){document.documentElement.classList.add('dark-mode');document.body?.classList.add('dark-mode')}})()</script>
+</head>
+<body>
+
+<div class="preloader"><div class="preloader-inner"><div class="preloader-logo"></div><div class="preloader-text">PULSE BANK</div></div></div>
+
+<!-- Demo Notice -->
+<div class="demo-bar">This is a sample website for demonstration &amp; advertising purposes only &#8212; not an official banking institution.</div>
+
+<!-- Navigation -->
+<nav class="navbar">
+    <div class="container">
+        <div class="nav-wrapper">
+            <div class="logo">
+                <a href="index.html">
+                    <div class="logo-mark">P</div>
+                    <span class="logo-text">Pulse Bank</span>
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li class="nav-dropdown">
+                    <a href="bank.html">Bank <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <div class="dropdown-inner">
+                            <div class="dropdown-col">
+                                <h6>Banking</h6>
+                                <ul>
+                                    <li><a href="bank.html"><i class="fas fa-landmark"></i> Pulse Accounts</a></li>
+                                    <li><a href="bank.html#credit-cards"><i class="fas fa-credit-card"></i> Credit Cards</a></li>
+                                    <li><a href="bank.html#online"><i class="fas fa-mobile-screen"></i> Online &amp; Mobile</a></li>
+                                    <li><a href="bank.html#why-pulse"><i class="fas fa-star"></i> Why Pulse?</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown-col">
+                                <h6>Quick Access</h6>
+                                <ul>
+                                    <li><a href="rates.html"><i class="fas fa-chart-line"></i> View Rates</a></li>
+                                    <li><a href="login.html"><i class="fas fa-sign-in-alt"></i> Online Banking</a></li>
+                                    <li><a href="security.html"><i class="fas fa-shield-halved"></i> Security Center</a></li>
+                                    <li><a href="faq.html"><i class="fas fa-circle-question"></i> FAQs</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown-promo">
+                                <h6>Get Rewards</h6>
+                                <p>For a limited time, get a reward when you bank with us! Additional terms apply.</p>
+                                <a href="register.html">Learn More →</a>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-dropdown">
+                    <a href="save.html">Save <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <div class="dropdown-inner-2col">
+                            <div class="dropdown-col">
+                                <h6>Savings Products</h6>
+                                <ul>
+                                    <li><a href="save.html#high-yield"><i class="fas fa-piggy-bank"></i> High Yield Savings</a></li>
+                                    <li><a href="save.html#certificates"><i class="fas fa-certificate"></i> Certificates</a></li>
+                                    <li><a href="save.html#money-market"><i class="fas fa-coins"></i> Money Market</a></li>
+                                    <li><a href="save.html#kids"><i class="fas fa-child"></i> Kids Club</a></li>
+                                    <li><a href="save.html#holiday"><i class="fas fa-gift"></i> Holiday Club</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown-promo">
+                                <h6>Certificates</h6>
+                                <p>Build your savings with a low-risk, fixed rate.* Additional terms apply.</p>
+                                <a href="save.html#certificates">Learn More →</a>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-dropdown">
+                    <a href="borrow.html">Borrow <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <div class="dropdown-inner">
+                            <div class="dropdown-col">
+                                <h6>Loans</h6>
+                                <ul>
+                                    <li><a href="borrow.html#personal"><i class="fas fa-money-bill"></i> Personal Loans</a></li>
+                                    <li><a href="borrow.html#auto"><i class="fas fa-car"></i> Auto Loans</a></li>
+                                    <li><a href="borrow.html#student"><i class="fas fa-graduation-cap"></i> Student Loans</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown-col">
+                                <h6>Home &amp; Cards</h6>
+                                <ul>
+                                    <li><a href="borrow.html#mortgage"><i class="fas fa-house"></i> Mortgage &amp; Home</a></li>
+                                    <li><a href="borrow.html#credit-cards"><i class="fas fa-credit-card"></i> Credit Cards</a></li>
+                                    <li><a href="borrow.html#refinance"><i class="fas fa-rotate"></i> Auto Refinance</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown-promo">
+                                <h6>0% Intro APR*</h6>
+                                <p>Pay no interest for 15 months on all purchases with a new Pulse credit card.</p>
+                                <a href="borrow.html#credit-cards">Learn More →</a>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-dropdown">
+                    <a href="wealth.html">Wealth <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <div class="dropdown-inner-2col">
+                            <div class="dropdown-col">
+                                <h6>Wealth &amp; Retirement</h6>
+                                <ul>
+                                    <li><a href="wealth.html#investment"><i class="fas fa-chart-pie"></i> Investment Team</a></li>
+                                    <li><a href="wealth.html#retirement"><i class="fas fa-umbrella-beach"></i> Retirement Planning</a></li>
+                                    <li><a href="wealth.html#financial"><i class="fas fa-compass"></i> Financial Planning</a></li>
+                                    <li><a href="wealth.html#estate"><i class="fas fa-building-columns"></i> Estate Planning</a></li>
+                                    <li><a href="wealth.html#ira"><i class="fas fa-rotate"></i> IRA Rollover</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown-promo">
+                                <h6>CFS Advisors</h6>
+                                <p>Build strength for tomorrow. Schedule your complimentary consultation today.</p>
+                                <a href="wealth.html">Get Started →</a>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-dropdown">
+                    <a href="insure.html">Insure <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <div class="dropdown-inner-2col">
+                            <div class="dropdown-col">
+                                <h6>Insurance</h6>
+                                <ul>
+                                    <li><a href="insure.html#medicare"><i class="fas fa-heart-pulse"></i> Medicare</a></li>
+                                    <li><a href="insure.html#auto"><i class="fas fa-car"></i> Auto Insurance</a></li>
+                                    <li><a href="insure.html#home"><i class="fas fa-house-chimney"></i> Home &amp; Renters</a></li>
+                                    <li><a href="insure.html#life"><i class="fas fa-hand-holding-heart"></i> Life Insurance</a></li>
+                                    <li><a href="insure.html#accident"><i class="fas fa-kit-medical"></i> Hospital Accident</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown-promo">
+                                <h6>Medicare Help</h6>
+                                <p>Dedicated Medicare Specialists to help you understand your options.</p>
+                                <a href="insure.html#medicare">Learn More →</a>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li><a href="payments.html" class="active">Payments</a></li>
+                <li><a href="learn.html">Learn</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="dark-toggle" aria-label="Toggle dark mode"><i class="fas fa-sun"></i><i class="fas fa-moon"></i></button>
+                <a href="login.html" class="nav-login">Login</a>
+                <a href="register.html" class="nav-cta">Open Account</a>
+                <button class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- Mobile Bottom Bar -->
+<div class="mobile-bottom-bar">
+    <a href="login.html" class="btn-outline">Login</a>
+    <a href="register.html" class="btn-primary">Open Account</a>
+</div>
+
+<!-- Page Header -->
+<section class="page-header">
+    <div class="container">
+        <h1 class="reveal">Payment Center</h1>
+        <p class="reveal">Manage your loans, make payments, and stay on top of your finances with convenient payment options.</p>
+    </div>
+</section>
+
+<!-- Payment Services Grid -->
+<section class="product-section">
+    <div class="container">
+        <div class="services-grid" style="grid-template-columns:repeat(4,1fr)">
+            <div class="service-card reveal">
+                <div class="service-icon"><i class="fas fa-car"></i></div>
+                <h3>Auto Loan Customer Center</h3>
+                <p>Manage your auto loan, view statements, make payments, set up autopay. Full control at your fingertips.</p>
+                <a href="login.html" class="service-link">Go to Auto Loan Center <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="service-card reveal">
+                <div class="service-icon"><i class="fas fa-wallet"></i></div>
+                <h3>One-Time Payments</h3>
+                <p>Make a quick one-time payment on any Pulse loan or credit card. Fast and secure.</p>
+                <a href="login.html" class="service-link">Make a Payment <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="service-card reveal">
+                <div class="service-icon"><i class="fas fa-envelope"></i></div>
+                <h3>Pay by Mail</h3>
+                <p>Send payments by mail to our processing center. Include account number for proper credit.</p>
+                <a href="contact.html" class="service-link">View Address <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="service-card reveal">
+                <div class="service-icon"><i class="fas fa-building"></i></div>
+                <h3>Pay at Branch</h3>
+                <p>Visit any Pulse branch during business hours. Mon–Thu 8:30–5, Fri 8:30–6, Sat 9–1.</p>
+                <a href="contact.html" class="service-link">Find a Branch <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Real-Time Account Alerts -->
+<section class="product-section bg-subtle">
+    <div class="container">
+        <div class="info-split reveal">
+            <div class="info-split-content">
+                <span class="section-label"><i class="fas fa-bell"></i> Alerts</span>
+                <h2>Real-Time Account Alerts</h2>
+                <p>Stay informed with instant notification. Never miss a payment or important account activity.</p>
+                <ul class="check-list">
+                    <li><i class="fas fa-check"></i> Transaction alerts</li>
+                    <li><i class="fas fa-check"></i> Payment due reminders</li>
+                    <li><i class="fas fa-check"></i> Balance threshold alerts</li>
+                    <li><i class="fas fa-check"></i> Security notifications</li>
+                    <li><i class="fas fa-check"></i> Account change alerts</li>
+                    <li><i class="fas fa-check"></i> Custom alert preferences</li>
+                </ul>
+                <a href="login.html" class="btn btn-primary btn-lg"><i class="fas fa-sign-in-alt"></i> Login to Set Up Alerts</a>
+            </div>
+            <div class="info-split-image">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="Account alerts and notifications">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Auto Pay Section -->
+<section class="product-section">
+    <div class="container">
+        <div class="info-split reverse reveal">
+            <div class="info-split-content">
+                <span class="section-label"><i class="fas fa-calendar-check"></i> Autopay</span>
+                <h2>Set Up Auto Pay</h2>
+                <p>Never worry about missing a payment. Auto Pay keeps you on schedule and may qualify you for interest rate discounts on eligible loans.</p>
+                <ul class="check-list">
+                    <li><i class="fas fa-check"></i> Never miss a payment</li>
+                    <li><i class="fas fa-check"></i> Save on interest rate discounts</li>
+                    <li><i class="fas fa-check"></i> Flexible scheduling</li>
+                    <li><i class="fas fa-check"></i> Easy setup through online banking</li>
+                    <li><i class="fas fa-check"></i> Cancel anytime</li>
+                </ul>
+                <a href="login.html" class="btn btn-primary btn-lg"><i class="fas fa-arrow-right"></i> Set Up Autopay</a>
+            </div>
+            <div class="info-split-image">
+                <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=800&q=80" alt="Automatic payments">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Bill Pay Section -->
+<section class="product-section bg-subtle">
+    <div class="container">
+        <div class="info-split reveal">
+            <div class="info-split-content">
+                <span class="section-label"><i class="fas fa-file-invoice-dollar"></i> Bill Pay</span>
+                <h2>Bill Pay Through Pulse</h2>
+                <p>Pay all your bills from one place. From utilities to credit cards, streamline your finances with Pulse Bill Pay.</p>
+                <ul class="check-list">
+                    <li><i class="fas fa-check"></i> Pay all your bills from one place</li>
+                    <li><i class="fas fa-check"></i> Schedule recurring payments</li>
+                    <li><i class="fas fa-check"></i> Pay anyone in the US</li>
+                    <li><i class="fas fa-check"></i> Track payment history</li>
+                    <li><i class="fas fa-check"></i> Set reminders</li>
+                </ul>
+                <a href="login.html" class="btn btn-primary btn-lg"><i class="fas fa-arrow-right"></i> Get Started with Bill Pay</a>
+            </div>
+            <div class="info-split-image">
+                <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80" alt="Bill pay and payments">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Bar -->
+<section class="contact-bar">
+    <div class="container">
+        <div class="contact-grid reveal">
+            <div class="contact-item">
+                <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                <h4>Branch Hours</h4>
+                <p>Mon–Thu 8:30–5 · Fri 8:30–6 · Sat 9–1</p>
+            </div>
+            <div class="contact-item">
+                <div class="contact-icon"><i class="fas fa-route"></i></div>
+                <h4>Routing #</h4>
+                <p>251480576</p>
+            </div>
+            <div class="contact-item">
+                <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                <h4>Email</h4>
+                <p><a href="mailto:dprinceabu@gmail.com" style="color:var(--primary);text-decoration:none">dprinceabu@gmail.com</a></p>
+            </div>
+            <div class="contact-item">
+                <div class="contact-icon"><i class="fas fa-location-dot"></i></div>
+                <h4>Location</h4>
+                <p>Harbour Center, George Town, Cayman Islands</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="product-section">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="section-label"><i class="fas fa-circle-question"></i> FAQs</span>
+            <h2>Payment Questions</h2>
+            <p>Common questions about making and managing your payments.</p>
+        </div>
+        <div class="faq-list reveal">
+            <div class="faq-item">
+                <button class="faq-question">How do I make a payment? <i class="fas fa-chevron-down"></i></button>
+                <div class="faq-answer"><div class="faq-answer-inner">You can make payments several ways: through our Auto Loan Customer Center or online banking, as a one-time payment online, by mail to our processing center (include your account number), or in person at any Pulse branch during business hours.</div></div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">Can I set up autopay? <i class="fas fa-chevron-down"></i></button>
+                <div class="faq-answer"><div class="faq-answer-inner">Yes! Autopay is easy to set up through online banking. You can choose your payment date and funding source. Autopay may also qualify you for an interest rate discount on eligible loans. You can cancel or modify autopay at any time.</div></div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">What if I miss a payment? <i class="fas fa-chevron-down"></i></button>
+                <div class="faq-answer"><div class="faq-answer-inner">If you miss a payment, contact us as soon as possible. We may be able to help you avoid late fees or negative credit reporting. Consider setting up autopay or payment reminders to stay on track. For hardship situations, we offer options — reach out to discuss your circumstances.</div></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Banner -->
+<section style="background:var(--bg);padding:80px 0">
+    <div class="container">
+        <div class="cta-banner reveal">
+            <h2>Manage Your Payments Today</h2>
+            <p>Stay on top of your loans and credit cards. Log in to make payments, set up autopay, or configure your alerts.</p>
+            <a href="login.html" class="btn btn-white btn-lg"><i class="fas fa-arrow-right"></i> Login to Payment Center</a>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid footer-grid-5">
+            <div class="footer-brand">
+                <div class="logo"><a href="index.html"><div class="logo-mark">P</div><span class="logo-text" style="color:#fff">Pulse Bank</span></a></div>
+                <p>Building financial strength together with modern banking, personalized support, and innovative digital tools since 1944.</p>
+                <div style="display:flex;gap:12px;margin-top:16px">
+                    <a href="#" style="width:36px;height:36px;border-radius:8px;background:rgba(255,255,255,.06);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.4);text-decoration:none;transition:all .3s"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" style="width:36px;height:36px;border-radius:8px;background:rgba(255,255,255,.06);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.4);text-decoration:none;transition:all .3s"><i class="fab fa-twitter"></i></a>
+                    <a href="#" style="width:36px;height:36px;border-radius:8px;background:rgba(255,255,255,.06);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.4);text-decoration:none;transition:all .3s"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" style="width:36px;height:36px;border-radius:8px;background:rgba(255,255,255,.06);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.4);text-decoration:none;transition:all .3s"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div>
+                <h5>Banking</h5>
+                <ul>
+                    <li><a href="bank.html">Pulse Accounts</a></li>
+                    <li><a href="bank.html#credit-cards">Credit Cards</a></li>
+                    <li><a href="save.html">Savings</a></li>
+                    <li><a href="borrow.html">Loans</a></li>
+                    <li><a href="rates.html">Rates</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5>Services</h5>
+                <ul>
+                    <li><a href="wealth.html">Wealth &amp; Retire</a></li>
+                    <li><a href="insure.html">Insurance</a></li>
+                    <li><a href="payments.html">Payments</a></li>
+                    <li><a href="services.html">All Services</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5>Company</h5>
+                <ul>
+                    <li><a href="about.html">About Pulse</a></li>
+                    <li><a href="about.html#careers">Careers</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="learn.html">News &amp; Articles</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5>Support</h5>
+                <ul>
+                    <li><a href="faq.html">FAQs</a></li>
+                    <li><a href="security.html">Security Center</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="login.html">Online Banking</a></li>
+                </ul>
+            </div>
+        </div>
+        <div style="border-top:1px solid rgba(255,255,255,.08);padding-top:24px;margin-top:48px">
+            <p style="font-size:12px;color:rgba(255,255,255,.3);line-height:1.7;margin-bottom:20px">
+                Pulse Bank is a not-for-profit, member-owned credit union. Deposits are federally insured by the National Credit Union Administration (NCUA) up to $250,000 per individual depositor. Equal Housing Opportunity Lender. NMLS# 402XXX. All loans subject to credit approval. Rates, terms, and conditions are subject to change without notice. Pulse Bank is not affiliated with any government agency. Products and services mentioned are trademarks of their respective holders. Investment and insurance products are not NCUA insured, not a deposit, not an obligation of the credit union, not guaranteed by the credit union, and may lose value. *APY = Annual Percentage Yield. APR = Annual Percentage Rate. Certain restrictions apply. Contact us for full details.
+            </p>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Pulse Bank. All rights reserved. <a href="privacy.html" style="color:rgba(255,255,255,.5);margin-left:8px">Privacy Policy</a> <a href="faq.html" style="color:rgba(255,255,255,.5);margin-left:8px">FAQs</a> <a href="#" style="color:rgba(255,255,255,.5);margin-left:8px">Sitemap</a></p>
+            <div class="footer-badges">
+                <span class="footer-badge"><i class="fas fa-shield-halved" style="margin-right:4px"></i> NCUA</span>
+                <span class="footer-badge"><i class="fas fa-house" style="margin-right:4px"></i> Equal Housing</span>
+                <span class="footer-badge"><i class="fas fa-lock" style="margin-right:4px"></i> SSL</span>
+                <span class="footer-badge"><i class="fas fa-award" style="margin-right:4px"></i> BBB A+</span>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

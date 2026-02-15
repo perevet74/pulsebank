@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard — Pulse Bank</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script>(function(){if(localStorage.getItem('theme')==='dark'){document.documentElement.classList.add('dark-mode');document.body?.classList.add('dark-mode')}})()</script>
+</head>
+<body>
+<div class="preloader"><div class="preloader-inner"><div class="preloader-logo"></div><div class="preloader-text">PULSE BANK</div></div></div>
+
+<!-- Demo Notice -->
+<div class="demo-bar">This is a sample website for demonstration &amp; advertising purposes only &#8212; not an official banking institution.</div>
+
+    <nav class="navbar scrolled">
+        <div class="container"><div class="nav-wrapper">
+            <div class="logo"><a href="index.html"><div class="logo-mark">P</div><span class="logo-text">Pulse Bank</span></a></div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="dark-toggle" aria-label="Toggle dark mode"><i class="fas fa-sun"></i><i class="fas fa-moon"></i></button>
+                <a href="#" onclick="logout();return false;" class="nav-login">Logout</a>
+                <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+            </div>
+        </div></div>
+    </nav>
+
+    <!-- Dashboard -->
+    <section class="dashboard-container">
+        <div class="container">
+            <div class="dashboard-header">
+                <h1>Welcome, <span id="userName"></span></h1>
+                <p>Account Number: <span id="accountNumber"></span></p>
+            </div>
+
+            <div class="dashboard-stats">
+                <div class="dashboard-card fade-in">
+                    <h3>Checking Balance</h3>
+                    <div class="amount">$<span id="checkingBalance">0.00</span></div>
+                </div>
+                <div class="dashboard-card fade-in">
+                    <h3>Savings Balance</h3>
+                    <div class="amount">$<span id="savingsBalance">0.00</span></div>
+                </div>
+                <div class="dashboard-card fade-in">
+                    <h3>Total Balance</h3>
+                    <div class="amount">$<span id="totalBalance">0.00</span></div>
+                </div>
+            </div>
+
+            <div class="dashboard-actions">
+                <button class="action-btn" onclick="openModal('depositModal')">
+                    <i class="fas fa-plus"></i> Deposit
+                </button>
+                <button class="action-btn" onclick="openModal('withdrawModal')">
+                    <i class="fas fa-minus"></i> Withdraw
+                </button>
+                <button class="action-btn" onclick="openModal('transferModal')">
+                    <i class="fas fa-exchange-alt"></i> Transfer
+                </button>
+            </div>
+
+            <div class="transactions-table fade-in">
+                <h2 style="padding: 1.5rem; margin: 0; border-bottom: 1px solid var(--border);">
+                    <i class="fas fa-clock"></i> Pending Deposits
+                </h2>
+                <div id="pendingDepositsSection" style="padding: 1.5rem; background: white; border-bottom: 1px solid var(--border);">
+                    <p style="text-align: center; color: var(--text-secondary);">Loading...</p>
+                </div>
+                
+                <h2 style="padding: 1.5rem; margin: 0; border-bottom: 1px solid var(--border);">Recent Transactions</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Type</th>
+                            <th>Description</th>
+                            <th>Amount</th>
+                            <th>Balance</th>
+                        </tr>
+                    </thead>
+                    <tbody id="transactionsBody">
+                        <tr>
+                            <td colspan="5" style="text-align: center; padding: 2rem;">Loading transactions...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deposit Modal -->
+    <div id="depositModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Deposit Funds</h2>
+                <button class="close-modal" onclick="closeModal('depositModal')">&times;</button>
+            </div>
+            <form id="depositForm">
+                <div class="form-group">
+                    <label for="depositAmount">Amount *</label>
+                    <input type="number" id="depositAmount" step="0.01" min="0.01" required>
+                </div>
+                <div class="form-group">
+                    <label for="depositAccountType">Account Type *</label>
+                    <select id="depositAccountType" required>
+                        <option value="checking">Checking</option>
+                        <option value="savings">Savings</option>
+                    </select>
+                </div>
+                <div id="depositMessage" class="form-error" style="display: none;"></div>
+                <button type="submit" class="btn-primary btn-large" style="width: 100%;">Deposit</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Withdraw Modal -->
+    <div id="withdrawModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Withdraw Funds</h2>
+                <button class="close-modal" onclick="closeModal('withdrawModal')">&times;</button>
+            </div>
+            <form id="withdrawForm">
+                <div class="form-group">
+                    <label for="withdrawAmount">Amount *</label>
+                    <input type="number" id="withdrawAmount" step="0.01" min="0.01" required>
+                </div>
+                <div class="form-group">
+                    <label for="withdrawAccountType">Account Type *</label>
+                    <select id="withdrawAccountType" required>
+                        <option value="checking">Checking</option>
+                        <option value="savings">Savings</option>
+                    </select>
+                </div>
+                <div id="withdrawMessage" class="form-error" style="display: none;"></div>
+                <button type="submit" class="btn-primary btn-large" style="width: 100%;">Withdraw</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Transfer Modal -->
+    <div id="transferModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Transfer Funds</h2>
+                <button class="close-modal" onclick="closeModal('transferModal')">&times;</button>
+            </div>
+            <form id="transferForm">
+                <div class="form-group">
+                    <label for="transferAmount">Amount *</label>
+                    <input type="number" id="transferAmount" step="0.01" min="0.01" required>
+                </div>
+                <div class="form-group">
+                    <label for="transferFromAccount">From Account *</label>
+                    <select id="transferFromAccount" required>
+                        <option value="checking">Checking</option>
+                        <option value="savings">Savings</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="transferToAccount">To Account Number *</label>
+                    <input type="text" id="transferToAccount" placeholder="Enter account number" required>
+                </div>
+                <div id="transferMessage" class="form-error" style="display: none;"></div>
+                <button type="submit" class="btn-primary btn-large" style="width: 100%;">Transfer</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
+

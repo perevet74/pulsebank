@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Borrow From Pulse — Loans, Mortgages, Credit Cards</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script>(function(){if(localStorage.getItem('theme')==='dark'){document.documentElement.classList.add('dark-mode');document.body?.classList.add('dark-mode')}})()</script>
+</head>
+<body>
+
+<div class="preloader"><div class="preloader-inner"><div class="preloader-logo"></div><div class="preloader-text">PULSE BANK</div></div></div>
+
+<!-- Demo Notice -->
+<div class="demo-bar">This is a sample website for demonstration &amp; advertising purposes only &#8212; not an official banking institution.</div>
+
+<!-- Navigation -->
+<nav class="navbar">
+    <div class="container">
+        <div class="nav-wrapper">
+            <div class="logo">
+                <a href="index.html">
+                    <div class="logo-mark">P</div>
+                    <span class="logo-text">Pulse Bank</span>
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li class="nav-dropdown">
+                    <a href="bank.html">Bank <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <div class="dropdown-inner">
+                            <div class="dropdown-col">
+                                <h6>Banking</h6>
+                                <ul>
+                                    <li><a href="bank.html"><i class="fas fa-landmark"></i> Pulse Accounts</a></li>
+                                    <li><a href="bank.html#credit-cards"><i class="fas fa-credit-card"></i> Credit Cards</a></li>
+                                    <li><a href="bank.html#online"><i class="fas fa-mobile-screen"></i> Online &amp; Mobile</a></li>
+                                    <li><a href="bank.html#why-pulse"><i class="fas fa-star"></i> Why Pulse?</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown-col">
+                                <h6>Quick Access</h6>
+                                <ul>
+                                    <li><a href="rates.html"><i class="fas fa-chart-line"></i> View Rates</a></li>
+                                    <li><a href="login.html"><i class="fas fa-sign-in-alt"></i> Online Banking</a></li>
+                                    <li><a href="security.html"><i class="fas fa-shield-halved"></i> Security Center</a></li>
+                                    <li><a href="faq.html"><i class="fas fa-circle-question"></i> FAQs</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown-promo">
+                                <h6>Get Rewards</h6>
+                                <p>For a limited time, get a reward when you bank with us! Additional terms apply.</p>
+                                <a href="register.html">Learn More →</a>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-dropdown">
+                    <a href="save.html">Save <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <div class="dropdown-inner-2col">
+                            <div class="dropdown-col">
+                                <h6>Savings Products</h6>
+                                <ul>
+                                    <li><a href="save.html#high-yield"><i class="fas fa-piggy-bank"></i> High Yield Savings</a></li>
+                                    <li><a href="save.html#certificates"><i class="fas fa-certificate"></i> Certificates</a></li>
+                                    <li><a href="save.html#money-market"><i class="fas fa-coins"></i> Money Market</a></li>
+                                    <li><a href="save.html#kids"><i class="fas fa-child"></i> Kids Club</a></li>
+                                    <li><a href="save.html#holiday"><i class="fas fa-gift"></i> Holiday Club</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown-promo">
+                                <h6>Certificates</h6>
+                                <p>Build your savings with a low-risk, fixed rate.* Additional terms apply.</p>
+                                <a href="save.html#certificates">Learn More →</a>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-dropdown">
+                    <a href="borrow.html" class="active">Borrow <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <div class="dropdown-inner">
+                            <div class="dropdown-col">
+                                <h6>Loans</h6>
+                                <ul>
+                                    <li><a href="borrow.html#personal"><i class="fas fa-money-bill"></i> Personal Loans</a></li>
+                                    <li><a href="borrow.html#auto"><i class="fas fa-car"></i> Auto Loans</a></li>
+                                    <li><a href="borrow.html#student"><i class="fas fa-graduation-cap"></i> Student Loans</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown-col">
+                                <h6>Home &amp; Cards</h6>
+                                <ul>
+                                    <li><a href="borrow.html#mortgage"><i class="fas fa-house"></i> Mortgage &amp; Home</a></li>
+                                    <li><a href="borrow.html#credit-cards"><i class="fas fa-credit-card"></i> Credit Cards</a></li>
+                                    <li><a href="borrow.html#refinance"><i class="fas fa-rotate"></i> Auto Refinance</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown-promo">
+                                <h6>0% Intro APR*</h6>
+                                <p>Pay no interest for 15 months on all purchases with a new Pulse credit card.</p>
+                                <a href="borrow.html#credit-cards">Learn More →</a>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-dropdown">
+                    <a href="wealth.html">Wealth <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <div class="dropdown-inner-2col">
+                            <div class="dropdown-col">
+                                <h6>Wealth &amp; Retirement</h6>
+                                <ul>
+                                    <li><a href="wealth.html#investment"><i class="fas fa-chart-pie"></i> Investment Team</a></li>
+                                    <li><a href="wealth.html#retirement"><i class="fas fa-umbrella-beach"></i> Retirement Planning</a></li>
+                                    <li><a href="wealth.html#financial"><i class="fas fa-compass"></i> Financial Planning</a></li>
+                                    <li><a href="wealth.html#estate"><i class="fas fa-building-columns"></i> Estate Planning</a></li>
+                                    <li><a href="wealth.html#ira"><i class="fas fa-rotate"></i> IRA Rollover</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown-promo">
+                                <h6>CFS Advisors</h6>
+                                <p>Build strength for tomorrow. Schedule your complimentary consultation today.</p>
+                                <a href="wealth.html">Get Started →</a>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-dropdown">
+                    <a href="insure.html">Insure <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <div class="dropdown-inner-2col">
+                            <div class="dropdown-col">
+                                <h6>Insurance</h6>
+                                <ul>
+                                    <li><a href="insure.html#medicare"><i class="fas fa-heart-pulse"></i> Medicare</a></li>
+                                    <li><a href="insure.html#auto"><i class="fas fa-car"></i> Auto Insurance</a></li>
+                                    <li><a href="insure.html#home"><i class="fas fa-house-chimney"></i> Home &amp; Renters</a></li>
+                                    <li><a href="insure.html#life"><i class="fas fa-hand-holding-heart"></i> Life Insurance</a></li>
+                                    <li><a href="insure.html#accident"><i class="fas fa-kit-medical"></i> Hospital Accident</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown-promo">
+                                <h6>Medicare Help</h6>
+                                <p>Dedicated Medicare Specialists to help you understand your options.</p>
+                                <a href="insure.html#medicare">Learn More →</a>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li><a href="payments.html">Payments</a></li>
+                <li><a href="learn.html">Learn</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="dark-toggle" aria-label="Toggle dark mode"><i class="fas fa-sun"></i><i class="fas fa-moon"></i></button>
+                <a href="login.html" class="nav-login">Login</a>
+                <a href="register.html" class="nav-cta">Open Account</a>
+                <button class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- Mobile Bottom Bar -->
+<div class="mobile-bottom-bar">
+    <a href="login.html" class="btn-outline">Login</a>
+    <a href="register.html" class="btn-primary">Open Account</a>
+</div>
+
+<!-- Product Hero -->
+<section class="product-hero">
+    <div class="container">
+        <nav class="breadcrumb reveal">
+            <a href="index.html">Home</a>
+            <span>›</span>
+            <span class="current">Borrow</span>
+        </nav>
+        <h1 class="reveal">Smart Borrowing Solutions</h1>
+        <p class="reveal">Competitive rates and flexible terms. From auto loans to mortgages and credit cards, we help you borrow smarter.</p>
+        <div class="product-highlights">
+            <div class="product-highlight reveal"><div class="product-highlight-value">5.89%</div><div class="product-highlight-label">Auto Loans</div></div>
+            <div class="product-highlight reveal"><div class="product-highlight-value">0% Intro APR*</div><div class="product-highlight-label">Cards</div></div>
+            <div class="product-highlight reveal"><div class="product-highlight-value">6.375%</div><div class="product-highlight-label">Mortgage</div></div>
+            <div class="product-highlight reveal"><div class="product-highlight-value">11.99%</div><div class="product-highlight-label">Personal</div></div>
+        </div>
+    </div>
+</section>
+
+<!-- Pulse Credit Cards -->
+<section id="credit-cards" class="product-section">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="section-label"><i class="fas fa-credit-card"></i> Credit Cards</span>
+            <h2>Pulse Credit Cards</h2>
+            <p>Choose the card that fits your lifestyle. Rewards, low rates, and member-first benefits.</p>
+        </div>
+        <div class="product-grid">
+            <div class="product-card reveal">
+                <h3>Cash Rewards Mastercard</h3>
+                <p>Earn cashback on every purchase with no annual fee.</p>
+                <div class="product-card-rate">
+                    <span class="rate-value">15.49<span class="rate-suffix">%</span></span>
+                    <div style="font-size:12px;color:var(--text-tertiary);margin-top:4px">APR variable</div>
+                </div>
+                <ul class="product-features">
+                    <li><i class="fas fa-check"></i> 1.5% cashback on all purchases</li>
+                    <li><i class="fas fa-check"></i> No annual fee</li>
+                    <li><i class="fas fa-check"></i> 0% intro APR for 15 months*</li>
+                    <li><i class="fas fa-check"></i> Purchase protection</li>
+                    <li><i class="fas fa-check"></i> Mobile wallet compatible</li>
+                </ul>
+                <a href="register.html" class="btn btn-outline" style="width:100%;justify-content:center">Apply Now</a>
+            </div>
+            <div class="product-card reveal">
+                <span class="product-card-badge">Best Rate</span>
+                <h3>Rewards Mastercard</h3>
+                <p>Points rewards with our lowest ongoing rate.</p>
+                <div class="product-card-rate">
+                    <span class="rate-value">9.99<span class="rate-suffix">%</span></span>
+                    <div style="font-size:12px;color:var(--text-tertiary);margin-top:4px">APR fixed</div>
+                </div>
+                <ul class="product-features">
+                    <li><i class="fas fa-check"></i> Points rewards program</li>
+                    <li><i class="fas fa-check"></i> No annual fee</li>
+                    <li><i class="fas fa-check"></i> Travel benefits</li>
+                    <li><i class="fas fa-check"></i> Balance transfer offers</li>
+                </ul>
+                <a href="register.html" class="btn btn-primary" style="width:100%;justify-content:center">Apply Now</a>
+            </div>
+            <div class="product-card reveal">
+                <h3>Choice Mastercard</h3>
+                <p>Low ongoing rate with reliable protection.</p>
+                <div class="product-card-rate">
+                    <span class="rate-value">11.49<span class="rate-suffix">%</span></span>
+                    <div style="font-size:12px;color:var(--text-tertiary);margin-top:4px">APR variable</div>
+                </div>
+                <ul class="product-features">
+                    <li><i class="fas fa-check"></i> Low ongoing rate</li>
+                    <li><i class="fas fa-check"></i> No annual fee</li>
+                    <li><i class="fas fa-check"></i> Fraud protection</li>
+                    <li><i class="fas fa-check"></i> Auto-pay discount</li>
+                </ul>
+                <a href="register.html" class="btn btn-outline" style="width:100%;justify-content:center">Apply Now</a>
+            </div>
+            <div class="product-card reveal">
+                <span class="product-card-badge" style="background:var(--primary)">Premium</span>
+                <h3>World Mastercard</h3>
+                <p>Premium rewards and exclusive benefits.</p>
+                <div class="product-card-rate">
+                    <span class="rate-value">14.49<span class="rate-suffix">%</span></span>
+                    <div style="font-size:12px;color:var(--text-tertiary);margin-top:4px">APR variable</div>
+                </div>
+                <ul class="product-features">
+                    <li><i class="fas fa-check"></i> Premium rewards program</li>
+                    <li><i class="fas fa-check"></i> Concierge service</li>
+                    <li><i class="fas fa-check"></i> Travel insurance</li>
+                    <li><i class="fas fa-check"></i> Airport lounge access</li>
+                    <li><i class="fas fa-check"></i> Extended warranty</li>
+                </ul>
+                <a href="register.html" class="btn btn-outline" style="width:100%;justify-content:center">Apply Now</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Auto & Motorcycle Loans -->
+<section id="auto" class="product-section bg-subtle">
+    <div class="container">
+        <div class="info-split reveal">
+            <div class="info-split-content">
+                <span class="section-label"><i class="fas fa-car"></i> Auto Loans</span>
+                <h2>Auto &amp; Motorcycle Loans</h2>
+                <p>Drive home in your dream vehicle with competitive auto loan rates. New or used, Pulse has you covered with flexible terms and fast approval.</p>
+                <div class="product-card-rate" style="display:inline-block;margin-bottom:24px">
+                    <span class="rate-value" style="font-size:36px;color:var(--primary)">5.89<span class="rate-suffix">%</span></span>
+                    <div style="font-size:13px;color:var(--text-tertiary);margin-top:4px">New Auto APR up to 66 mo · Used 6.19%</div>
+                </div>
+                <ul class="check-list">
+                    <li><i class="fas fa-check"></i> Competitive rates for new and used vehicles</li>
+                    <li><i class="fas fa-check"></i> Flexible terms up to 66 months</li>
+                    <li><i class="fas fa-check"></i> No prepayment penalty</li>
+                    <li><i class="fas fa-check"></i> Fast approval process</li>
+                    <li><i class="fas fa-check"></i> Refinance options available</li>
+                </ul>
+                <a href="register.html" class="btn btn-primary btn-lg"><i class="fas fa-arrow-right"></i> Apply for Auto Loan</a>
+            </div>
+            <div class="info-split-image">
+                <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=800&q=80" alt="Auto loan">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Mortgage & Home Loans -->
+<section id="mortgage" class="product-section">
+    <div class="container">
+        <div class="info-split reverse reveal">
+            <div class="info-split-content">
+                <span class="section-label"><i class="fas fa-house"></i> Mortgage</span>
+                <h2>Mortgage &amp; Home Loans</h2>
+                <p>Buy, build, or refinance your home with Pulse. Competitive rates and personalized service for your biggest financial milestone.</p>
+                <div style="display:flex;flex-wrap:wrap;gap:24px;margin-bottom:24px">
+                    <div class="product-card-rate" style="display:inline-block">
+                        <span class="rate-value" style="font-size:28px;color:var(--primary)">6.375<span class="rate-suffix">%</span></span>
+                        <div style="font-size:12px;color:var(--text-tertiary);margin-top:4px">10yr Refinance</div>
+                    </div>
+                    <div class="product-card-rate" style="display:inline-block">
+                        <span class="rate-value" style="font-size:28px;color:var(--primary)">6.875<span class="rate-suffix">%</span></span>
+                        <div style="font-size:12px;color:var(--text-tertiary);margin-top:4px">30yr Purchase</div>
+                    </div>
+                    <div class="product-card-rate" style="display:inline-block">
+                        <span class="rate-value" style="font-size:28px;color:var(--primary)">6.625<span class="rate-suffix">%</span></span>
+                        <div style="font-size:12px;color:var(--text-tertiary);margin-top:4px">10/1 ARM</div>
+                    </div>
+                </div>
+                <p style="margin-bottom:16px"><strong>HELOC:</strong> 2.49% intro rate available.</p>
+                <ul class="check-list">
+                    <li><i class="fas fa-check"></i> Fixed and adjustable rate options</li>
+                    <li><i class="fas fa-check"></i> Home equity lines of credit</li>
+                    <li><i class="fas fa-check"></i> Low closing costs</li>
+                    <li><i class="fas fa-check"></i> Local mortgage specialists</li>
+                </ul>
+                <a href="rates.html" class="btn btn-outline" style="margin-right:12px"><i class="fas fa-chart-line"></i> View Rates</a>
+                <a href="register.html" class="btn btn-primary btn-lg"><i class="fas fa-arrow-right"></i> Get Pre-Approved</a>
+            </div>
+            <div class="info-split-image">
+                <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=800&q=80" alt="Mortgage home">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Personal Loans -->
+<section id="personal" class="product-section bg-subtle">
+    <div class="container">
+        <div class="info-split reveal">
+            <div class="info-split-content">
+                <span class="section-label"><i class="fas fa-money-bill"></i> Personal Loans</span>
+                <h2>Personal Loans</h2>
+                <p>Borrow $1,000 to $50,000 for almost any purpose. Fixed rates, no collateral required, and fast funding in 1–3 business days.</p>
+                <div class="product-card-rate" style="display:inline-block;margin-bottom:24px">
+                    <span class="rate-value" style="font-size:36px;color:var(--primary)">11.99<span class="rate-suffix">%</span></span>
+                    <div style="font-size:13px;color:var(--text-tertiary);margin-top:4px">APR · Borrow $1K–$50K</div>
+                </div>
+                <ul class="check-list">
+                    <li><i class="fas fa-check"></i> Fixed rates — predictable monthly payments</li>
+                    <li><i class="fas fa-check"></i> No collateral required</li>
+                    <li><i class="fas fa-check"></i> Fast funding in 1–3 business days</li>
+                    <li><i class="fas fa-check"></i> Debt consolidation</li>
+                    <li><i class="fas fa-check"></i> Home improvement projects</li>
+                    <li><i class="fas fa-check"></i> Major purchases, medical expenses, and more</li>
+                </ul>
+                <a href="register.html" class="btn btn-primary btn-lg"><i class="fas fa-arrow-right"></i> Apply for Personal Loan</a>
+            </div>
+            <div class="info-split-image">
+                <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=80" alt="Personal loan">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Student Loans -->
+<section id="student" class="product-section">
+    <div class="container">
+        <div class="info-split reverse reveal">
+            <div class="info-split-content">
+                <span class="section-label"><i class="fas fa-graduation-cap"></i> Education</span>
+                <h2>Student Loans</h2>
+                <p>Invest in your future with Pulse student loans. Competitive rates, flexible repayment options, and no origination fees. Undergraduate, graduate, and parent loans available.</p>
+                <ul class="check-list">
+                    <li><i class="fas fa-check"></i> Competitive rates for education</li>
+                    <li><i class="fas fa-check"></i> Flexible repayment terms</li>
+                    <li><i class="fas fa-check"></i> No origination fees</li>
+                    <li><i class="fas fa-check"></i> Undergraduate and graduate options</li>
+                    <li><i class="fas fa-check"></i> Deferred repayment while in school</li>
+                </ul>
+                <a href="register.html" class="btn btn-primary btn-lg"><i class="fas fa-arrow-right"></i> Apply for Student Loan</a>
+            </div>
+            <div class="info-split-image">
+                <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=80" alt="Student loans">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Auto Refinance -->
+<section id="refinance" class="product-section bg-subtle">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="section-label"><i class="fas fa-rotate"></i> Refinance</span>
+            <h2>Auto Refinance</h2>
+            <p>Already have an auto loan elsewhere? Refinance with Pulse to potentially lower your rate and save money on your monthly payment. Quick application and fast decision.</p>
+        </div>
+        <div class="reveal" style="text-align:center">
+            <a href="register.html" class="btn btn-outline btn-lg"><i class="fas fa-arrow-right"></i> Check Refinance Options</a>
+        </div>
+    </div>
+</section>
+
+<!-- Comparison Table -->
+<section class="product-section">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="section-label"><i class="fas fa-table"></i> Compare</span>
+            <h2>Loan Products at a Glance</h2>
+            <p>All loan products subject to credit approval. Rates effective Feb 2026.</p>
+        </div>
+        <div class="reveal">
+            <div class="comparison-table-wrap"><table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>APR</th>
+                        <th>Term</th>
+                        <th>Min Amount</th>
+                        <th>Prepayment Penalty</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Cash Rewards Mastercard</td>
+                        <td>15.49% variable</td>
+                        <td>—</td>
+                        <td>—</td>
+                        <td>None</td>
+                    </tr>
+                    <tr>
+                        <td>Rewards Mastercard</td>
+                        <td>9.99% fixed</td>
+                        <td>—</td>
+                        <td>—</td>
+                        <td>None</td>
+                    </tr>
+                    <tr>
+                        <td>Choice Mastercard</td>
+                        <td>11.49% variable</td>
+                        <td>—</td>
+                        <td>—</td>
+                        <td>None</td>
+                    </tr>
+                    <tr>
+                        <td>World Mastercard</td>
+                        <td>14.49% variable</td>
+                        <td>—</td>
+                        <td>—</td>
+                        <td>None</td>
+                    </tr>
+                    <tr class="highlight-row">
+                        <td>Auto Loan (New)</td>
+                        <td>5.89%</td>
+                        <td>Up to 66 mo</td>
+                        <td>—</td>
+                        <td>None</td>
+                    </tr>
+                    <tr>
+                        <td>Auto Loan (Used)</td>
+                        <td>6.19%</td>
+                        <td>Up to 66 mo</td>
+                        <td>—</td>
+                        <td>None</td>
+                    </tr>
+                    <tr>
+                        <td>Mortgage 10yr Refinance</td>
+                        <td>6.375%</td>
+                        <td>10 years</td>
+                        <td>—</td>
+                        <td>None</td>
+                    </tr>
+                    <tr>
+                        <td>Mortgage 30yr Purchase</td>
+                        <td>6.875%</td>
+                        <td>30 years</td>
+                        <td>—</td>
+                        <td>None</td>
+                    </tr>
+                    <tr>
+                        <td>Mortgage 10/1 ARM</td>
+                        <td>6.625%</td>
+                        <td>10yr fixed / 20yr adj</td>
+                        <td>—</td>
+                        <td>None</td>
+                    </tr>
+                    <tr>
+                        <td>HELOC</td>
+                        <td>2.49% intro</td>
+                        <td>Variable</td>
+                        <td>—</td>
+                        <td>None</td>
+                    </tr>
+                    <tr>
+                        <td>Personal Loan</td>
+                        <td>11.99%</td>
+                        <td>12–60 mo</td>
+                        <td>$1,000</td>
+                        <td>None</td>
+                    </tr>
+                    <tr>
+                        <td>Student Loan</td>
+                        <td>Competitive</td>
+                        <td>Variable</td>
+                        <td>—</td>
+                        <td>None</td>
+                    </tr>
+                </tbody>
+            </table></div>
+            <p style="font-size:13px;color:var(--text-tertiary);margin-top:16px">*0% intro APR for 15 months on purchases. After intro period, standard APR applies. Rates, terms, and conditions subject to change. Contact us for full details.</p>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="product-section bg-subtle">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="section-label"><i class="fas fa-circle-question"></i> FAQs</span>
+            <h2>Borrowing Questions</h2>
+            <p>Common questions about applying for and managing your loans.</p>
+        </div>
+        <div class="faq-list reveal">
+            <div class="faq-item">
+                <button class="faq-question">How do I apply for a loan? <i class="fas fa-chevron-down"></i></button>
+                <div class="faq-answer"><div class="faq-answer-inner">You can apply online through our secure application, visit a branch, or call our loan department. For most personal and auto loans, you'll receive a decision within minutes. Mortgage applications may take a few days for full approval.</div></div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">What credit score do I need? <i class="fas fa-chevron-down"></i></button>
+                <div class="faq-answer"><div class="faq-answer-inner">Credit requirements vary by product. We offer options for a range of credit profiles. Our best rates are typically available to those with good to excellent credit (usually 700+), but we encourage all members to apply — we consider your full financial picture, not just a score.</div></div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">How fast can I get funded? <i class="fas fa-chevron-down"></i></button>
+                <div class="faq-answer"><div class="faq-answer-inner">Personal loans are often funded within 1–3 business days after approval. Auto loan proceeds can be sent to the dealer or mailed to you, typically within a few days. Credit card applications are usually approved instantly with same-day access upon approval.</div></div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">Can I pay off my loan early? <i class="fas fa-chevron-down"></i></button>
+                <div class="faq-answer"><div class="faq-answer-inner">Yes. Pulse loans have no prepayment penalties. You can make extra payments or pay off your loan in full at any time without additional fees. Paying early may reduce the total interest you pay over the life of the loan.</div></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Banner -->
+<section style="background:var(--bg);padding:80px 0">
+    <div class="container">
+        <div class="cta-banner reveal">
+            <h2>Apply For Your Loan Today</h2>
+            <p>Ready to borrow? Whether it's a car, home, or personal need, Pulse offers competitive rates and a simple application process. Get started in minutes.</p>
+            <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+                <a href="register.html" class="btn btn-white btn-lg"><i class="fas fa-arrow-right"></i> Apply Now</a>
+                <a href="contact.html" class="btn btn-ghost btn-lg" style="border-color:rgba(255,255,255,.3)"><i class="fas fa-phone"></i> Talk to a Specialist</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid footer-grid-5">
+            <div class="footer-brand">
+                <div class="logo"><a href="index.html"><div class="logo-mark">P</div><span class="logo-text" style="color:#fff">Pulse Bank</span></a></div>
+                <p>Building financial strength together with modern banking, personalized support, and innovative digital tools since 1944.</p>
+                <div style="display:flex;gap:12px;margin-top:16px">
+                    <a href="#" style="width:36px;height:36px;border-radius:8px;background:rgba(255,255,255,.06);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.4);text-decoration:none;transition:all .3s"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" style="width:36px;height:36px;border-radius:8px;background:rgba(255,255,255,.06);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.4);text-decoration:none;transition:all .3s"><i class="fab fa-twitter"></i></a>
+                    <a href="#" style="width:36px;height:36px;border-radius:8px;background:rgba(255,255,255,.06);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.4);text-decoration:none;transition:all .3s"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" style="width:36px;height:36px;border-radius:8px;background:rgba(255,255,255,.06);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.4);text-decoration:none;transition:all .3s"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div>
+                <h5>Banking</h5>
+                <ul>
+                    <li><a href="bank.html">Pulse Accounts</a></li>
+                    <li><a href="bank.html#credit-cards">Credit Cards</a></li>
+                    <li><a href="save.html">Savings</a></li>
+                    <li><a href="borrow.html">Loans</a></li>
+                    <li><a href="rates.html">Rates</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5>Services</h5>
+                <ul>
+                    <li><a href="wealth.html">Wealth &amp; Retire</a></li>
+                    <li><a href="insure.html">Insurance</a></li>
+                    <li><a href="payments.html">Payments</a></li>
+                    <li><a href="services.html">All Services</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5>Company</h5>
+                <ul>
+                    <li><a href="about.html">About Pulse</a></li>
+                    <li><a href="about.html#careers">Careers</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="learn.html">News &amp; Articles</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5>Support</h5>
+                <ul>
+                    <li><a href="faq.html">FAQs</a></li>
+                    <li><a href="security.html">Security Center</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="login.html">Online Banking</a></li>
+                </ul>
+            </div>
+        </div>
+        <div style="border-top:1px solid rgba(255,255,255,.08);padding-top:24px;margin-top:48px">
+            <p style="font-size:12px;color:rgba(255,255,255,.3);line-height:1.7;margin-bottom:20px">
+                Pulse Bank is a not-for-profit, member-owned credit union. Deposits are federally insured by the National Credit Union Administration (NCUA) up to $250,000 per individual depositor. Equal Housing Opportunity Lender. NMLS# 402XXX. All loans subject to credit approval. Rates, terms, and conditions are subject to change without notice. Pulse Bank is not affiliated with any government agency. Products and services mentioned are trademarks of their respective holders. Investment and insurance products are not NCUA insured, not a deposit, not an obligation of the credit union, not guaranteed by the credit union, and may lose value. *APY = Annual Percentage Yield. APR = Annual Percentage Rate. Certain restrictions apply. Contact us for full details.
+            </p>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Pulse Bank. All rights reserved. <a href="privacy.html" style="color:rgba(255,255,255,.5);margin-left:8px">Privacy Policy</a> <a href="faq.html" style="color:rgba(255,255,255,.5);margin-left:8px">FAQs</a> <a href="#" style="color:rgba(255,255,255,.5);margin-left:8px">Sitemap</a></p>
+            <div class="footer-badges">
+                <span class="footer-badge"><i class="fas fa-shield-halved" style="margin-right:4px"></i> NCUA</span>
+                <span class="footer-badge"><i class="fas fa-house" style="margin-right:4px"></i> Equal Housing</span>
+                <span class="footer-badge"><i class="fas fa-lock" style="margin-right:4px"></i> SSL</span>
+                <span class="footer-badge"><i class="fas fa-award" style="margin-right:4px"></i> BBB A+</span>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
